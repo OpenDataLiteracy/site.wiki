@@ -38,8 +38,11 @@ Email to interns:
 
 5. Publication? 
 - example: http://ci-journal.net/index.php/ciej/article/view/1302 
+- Engage Will and David. 
 - Data Literacy in Washington State? In the PNW? Something like this.. 
+
 
 6. WSHS
 - Nic fwd messages from Jennifer. 
+- Schedule that meeting... 10th or 12th... [ can we schedule that for the 12th ] 
 
